@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "npm --prefix ./anushree-portfolio run dev"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Croptimizer illustration</title>
+  <desc id="desc">An editorial illustration for Croptimizer, agri machine learning.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#6c7a3c" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#6c7a3c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#6c7a3c" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">05</text>
+
+  <g fill="none" stroke="#6c7a3c">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#6c7a3c" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#6c7a3c" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#6c7a3c" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#6c7a3c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M0 150V-20"/>
+      <path d="M0 34C-52 30 -86 0 -94 -46C-42 -44 -10 -14 0 34Z"/>
+      <path d="M0 62C54 58 88 26 96 -22C42 -20 8 10 0 62Z"/>
+      <path d="M-2 150C-2 108 -2 72 0 44" opacity="0.5"/>
+      <rect x="50" y="-150" width="132" height="86" rx="4"/>
+      <path d="M72 -124H158M72 -102H136M72 -80H150"/>
+      <circle cx="-104" cy="-110" r="30"/>
+      <path d="M-118 -102C-104 -124 -86 -122 -90 -96C-94 -76 -112 -82 -118 -102Z"/>
+      <path d="M-114 -96C-106 -104 -100 -110 -94 -114" opacity="0.55"/>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Wine Quality illustration</title>
+  <desc id="desc">An editorial illustration for Wine Quality, classical ml.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#7a2f3a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#7a2f3a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#7a2f3a" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">10</text>
+
+  <g fill="none" stroke="#7a2f3a">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#7a2f3a" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#7a2f3a" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#7a2f3a" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#7a2f3a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M-78 -132H78L64 18C61 70 34 98 0 98C-34 98 -61 70 -64 18Z"/>
+      <path d="M-58 -38C-24 -14 24 -14 58 -38"/>
+      <path d="M0 98V146M-48 146H48"/>
+      <circle cx="-22" cy="28" r="6" fill="#7a2f3a" stroke="none"/>
+      <circle cx="22" cy="54" r="4" fill="#7a2f3a" stroke="none"/>
+      <circle cx="-3" cy="-2" r="3" fill="#7a2f3a" stroke="none"/>
+      <g opacity="0.5">
+        <path d="M96 112H146M96 112V62M96 72H146"/>
+        <circle cx="112" cy="88" r="3" fill="#7a2f3a" stroke="none"/>
+        <circle cx="132" cy="78" r="3" fill="#7a2f3a" stroke="none"/>
+        <circle cx="124" cy="102" r="3" fill="#7a2f3a" stroke="none"/>
+      </g>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>

@@ -1,0 +1,341 @@
+.greeting-track {
+  position: relative;
+  z-index: 250;
+  height: 172svh;
+  background: var(--cream);
+}
+
+.greeting-sticky {
+  --greeting-progress: 0;
+  --greeting-exit: 0;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+}
+
+.greeting-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: clamp(18px, 3.2vh, 30px) var(--gutter);
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(
+      ellipse 40% 42% at 82% 16%,
+      rgba(168, 137, 92, 0.18),
+      transparent 66%
+    ),
+    radial-gradient(
+      ellipse 46% 46% at 12% 88%,
+      rgba(40, 66, 50, 0.1),
+      transparent 68%
+    ),
+    linear-gradient(180deg, #f6f1e6 0%, #ede6d8 100%);
+}
+
+.greeting-wash {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.greeting-wash-a {
+  top: -24vmax;
+  right: -18vmax;
+  width: 60vmax;
+  height: 60vmax;
+  background: radial-gradient(
+    circle,
+    rgba(215, 194, 160, 0.3) 0%,
+    rgba(215, 194, 160, 0.08) 45%,
+    transparent 68%
+  );
+  animation: greeting-wash-a 26s ease-in-out infinite alternate;
+}
+
+.greeting-wash-b {
+  bottom: -26vmax;
+  left: -20vmax;
+  width: 58vmax;
+  height: 58vmax;
+  background: radial-gradient(
+    circle,
+    rgba(40, 66, 50, 0.14) 0%,
+    rgba(40, 66, 50, 0.04) 46%,
+    transparent 70%
+  );
+  animation: greeting-wash-b 32s ease-in-out infinite alternate;
+}
+
+@keyframes greeting-wash-a {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(4%, 3%, 0) scale(1.06);
+  }
+}
+
+@keyframes greeting-wash-b {
+  from {
+    transform: translate3d(2%, 2%, 0) scale(1.03);
+  }
+  to {
+    transform: translate3d(-3%, -2%, 0) scale(0.98);
+  }
+}
+
+.greeting-frame {
+  position: absolute;
+  inset: clamp(10px, 1.6vh, 16px);
+  border: 1px solid rgba(32, 37, 30, 0.13);
+  pointer-events: none;
+}
+
+.greeting-top,
+.greeting-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  width: 100%;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.greeting-scene {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+}
+
+.greeting-scene-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: clamp(6px, 1.6vh, 18px) 0;
+  text-align: center;
+  transform: translate3d(
+    0,
+    calc(var(--greeting-progress, 0) * -30px),
+    0
+  );
+  opacity: calc(1 - var(--greeting-exit, 0) * 0.22);
+  will-change: transform, opacity;
+}
+
+.greeting-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.greeting-title-line {
+  display: block;
+  font-size: clamp(58px, 8.4vw, 118px);
+  letter-spacing: -0.055em;
+  line-height: 0.94;
+}
+
+.greeting-title-line-second {
+  margin-top: clamp(4px, 0.9vh, 10px);
+  color: var(--forest);
+  font-size: clamp(46px, 6.9vw, 98px);
+  letter-spacing: -0.05em;
+  line-height: 1.02;
+}
+
+.greeting-role {
+  margin-top: clamp(16px, 2.8vh, 26px);
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: clamp(15px, 1.28vw, 18px);
+  letter-spacing: 0.015em;
+  line-height: 1.6;
+}
+
+.greeting-role::before {
+  content: '';
+  display: block;
+  width: 36px;
+  height: 1px;
+  margin: 0 auto 14px;
+  background: var(--brass);
+  opacity: 0.65;
+}
+
+.greeting-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.greeting-foot-year {
+  justify-self: end;
+}
+
+.greeting-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 2px 7px;
+  border: 0;
+  border-bottom: 1px solid rgba(32, 37, 30, 0.24);
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  opacity: calc(1 - var(--greeting-progress, 0) * 2.2);
+  transition:
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.greeting-scroll svg {
+  animation: greeting-cue-bob 1.9s ease-in-out infinite;
+}
+
+.greeting-scroll:hover,
+.greeting-scroll:focus-visible {
+  border-color: var(--forest);
+  color: var(--forest);
+}
+
+@keyframes greeting-cue-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+.welcome-arrival {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  animation: welcome-arrival-in 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes welcome-arrival-in {
+  from {
+    opacity: 0;
+    transform: scale(1.018);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.portfolio-shell.is-behind-intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  visibility: hidden;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+@media (max-width: 560px) {
+  .greeting-screen {
+    padding: 16px var(--gutter);
+  }
+
+  .greeting-frame {
+    inset: 8px;
+  }
+
+  .greeting-top {
+    justify-content: center;
+  }
+
+  .greeting-top > span:last-child,
+  .greeting-foot-note,
+  .greeting-foot-year {
+    display: none;
+  }
+
+  .greeting-bottom {
+    display: flex;
+    justify-content: center;
+  }
+
+  .greeting-title-line {
+    font-size: clamp(50px, 14vw, 68px);
+  }
+
+  .greeting-title-line-second {
+    font-size: clamp(40px, 11.4vw, 56px);
+  }
+
+  .greeting-role {
+    max-width: 320px;
+    margin-top: 16px;
+    font-size: 15px;
+  }
+}
+
+@media (max-height: 720px) and (min-width: 561px) {
+  .greeting-title {
+    margin-top: 8px;
+  }
+
+  .greeting-title-line {
+    font-size: clamp(44px, 9.4vh, 76px);
+  }
+
+  .greeting-title-line-second {
+    font-size: clamp(36px, 7.6vh, 60px);
+  }
+
+  .greeting-role {
+    margin-top: 12px;
+  }
+
+  .greeting-role::before {
+    margin-bottom: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .greeting-wash,
+  .greeting-scroll svg,
+  .welcome-arrival {
+    animation: none;
+  }
+
+  .greeting-scene-inner {
+    transform: none;
+    opacity: 1;
+  }
+
+  .greeting-scroll {
+    opacity: 0.85;
+    transition: none;
+  }
+}

@@ -1,0 +1,536 @@
+.orbit-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.orbit-stage {
+  --orbit-head-x: 50%;
+  --orbit-head-y: 43.7%;
+  --orbit-radius-ratio: 1.2;
+  --orbit-depth: 0.3;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.orbit-role {
+  position: absolute;
+  top: 50%;
+  z-index: 0;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.24em;
+  opacity: 0.62;
+  pointer-events: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+}
+
+.orbit-role-left {
+  left: 2px;
+  transform: translateY(-50%) rotate(180deg) translateZ(-80px);
+}
+
+.orbit-role-right {
+  right: 2px;
+  transform: translateY(-50%) translateZ(-80px);
+}
+
+.orbit-line {
+  position: absolute;
+  left: calc(50% + var(--orbit-cx, 0px));
+  top: calc(50% + var(--orbit-cy, 0px));
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.orbit-line-primary {
+  width: calc(var(--orbit-rx, 180px) * 2);
+  height: calc(var(--orbit-ry, 65px) * 2);
+  border: 1px solid rgba(168, 137, 92, 0.3);
+  transform: translate(-50%, -50%);
+}
+
+.portrait-holder {
+  --portrait-w: min(38vw, 50vh, 480px);
+  --portrait-w: min(38vw, 50svh, 480px);
+  --portrait-y: clamp(18px, 2.6vh, 26px);
+  position: absolute;
+  left: 50%;
+  top: calc(50% + var(--portrait-y));
+  z-index: 1;
+  width: var(--portrait-w);
+  height: var(--portrait-w);
+  aspect-ratio: 1 / 1;
+  transform: translate3d(-50%, -50%, 0);
+  transform-style: preserve-3d;
+  pointer-events: none;
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 0.7, 0.2, 1),
+    filter 0.65s cubic-bezier(0.22, 0.7, 0.2, 1);
+}
+
+.portrait-holder.is-dimmed {
+  opacity: 0.14;
+  filter: blur(3px);
+}
+
+.portrait-holder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: grayscale(1) contrast(1.04);
+  user-select: none;
+}
+
+.skill-node {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 10;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 7px 9px 6px;
+  border: 1px solid var(--line-strong);
+  background: rgba(242, 239, 230, 0.97);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transform-origin: 50% 50%;
+  backface-visibility: hidden;
+  will-change: transform, opacity, filter;
+  transition:
+    background-color 0.28s ease,
+    color 0.28s ease,
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.skill-node:hover,
+.skill-node:focus-visible {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--cream);
+  box-shadow: 0 16px 34px rgba(24, 39, 29, 0.18);
+}
+
+.skill-node:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 4px;
+}
+
+.skill-node.is-selected {
+  background: var(--forest-deep);
+  border-color: var(--forest-deep);
+  color: var(--cream);
+  box-shadow: 0 34px 90px rgba(19, 31, 23, 0.34);
+}
+
+.skill-node.is-receded {
+  pointer-events: none;
+}
+
+.skill-node-index {
+  color: var(--brass-ink);
+  font-size: 8px;
+  transition: color 0.28s ease;
+}
+
+.skill-node-name {
+  font-size: 9.5px;
+}
+
+.skill-node-name-short {
+  display: none;
+}
+
+.skill-node-count {
+  padding-left: 8px;
+  border-left: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 8px;
+  transition:
+    color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.skill-node:hover .skill-node-index,
+.skill-node:focus-visible .skill-node-index,
+.skill-node.is-selected .skill-node-index {
+  color: var(--brass-soft);
+}
+
+.skill-node:hover .skill-node-count,
+.skill-node:focus-visible .skill-node-count,
+.skill-node.is-selected .skill-node-count {
+  border-color: rgba(242, 239, 230, 0.24);
+  color: var(--brass-soft);
+}
+
+.orbit-caption-left,
+.orbit-caption-right {
+  position: absolute;
+  bottom: 0;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  letter-spacing: 0.16em;
+  opacity: 0.6;
+  pointer-events: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.orbit-caption-left {
+  left: 0;
+}
+
+.orbit-caption-right {
+  right: 0;
+}
+
+.orbit-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: radial-gradient(
+    ellipse at 50% 42%,
+    rgba(20, 31, 23, 0) 12%,
+    rgba(20, 31, 23, 0.45) 100%
+  );
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.55s ease;
+}
+
+.orbit-scrim.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.skill-dossier {
+  position: fixed;
+  right: var(--gutter);
+  bottom: clamp(20px, 4vh, 44px);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  width: min(424px, calc(100vw - 32px));
+  max-height: min(78svh, 700px);
+  padding: 20px 22px 22px;
+  background: var(--cream);
+  border: 1px solid rgba(32, 37, 30, 0.32);
+  box-shadow: 0 28px 90px rgba(17, 27, 19, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(26px);
+  transition:
+    opacity 0.5s cubic-bezier(0.22, 0.7, 0.2, 1),
+    transform 0.5s cubic-bezier(0.22, 0.7, 0.2, 1);
+}
+
+.skill-dossier::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: var(--brass);
+}
+
+.skill-dossier.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.dossier-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dossier-top .mono {
+  color: var(--brass-ink);
+  font-size: 8px;
+}
+
+.icon-button {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    background-color 0.28s ease,
+    color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.icon-button:hover,
+.icon-button:focus-visible {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: var(--cream);
+}
+
+.icon-button:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+.dossier-body {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--brass) transparent;
+}
+
+.dossier-kicker {
+  display: block;
+  margin-top: 22px;
+  color: var(--brass-ink);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.skill-dossier h2 {
+  margin: 12px 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.2vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.dossier-body > p {
+  margin: 0 0 24px;
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+
+.dossier-index {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.dossier-index li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: baseline;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.dossier-index-number {
+  color: var(--brass-ink);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.dossier-index-title {
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.dossier-index-category {
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  letter-spacing: 0.06em;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.dossier-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+  padding-top: 4px;
+}
+
+.dossier-github {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+
+.dossier-github:hover,
+.dossier-github:focus-visible {
+  color: var(--forest);
+}
+
+.dossier-back {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--forest);
+  background: var(--forest);
+  color: var(--cream);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.dossier-back:hover,
+.dossier-back:focus-visible {
+  background: var(--forest-deep);
+  border-color: var(--forest-deep);
+}
+
+.dossier-back:focus-visible,
+.dossier-github:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1180px) {
+  .orbit-role,
+  .orbit-caption-left,
+  .orbit-caption-right {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .skill-node {
+    gap: 6px;
+    padding: 6px 8px 5px;
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+
+  .skill-node-index,
+  .skill-node-count {
+    display: none;
+  }
+
+  .skill-node-name {
+    font-size: 9px;
+  }
+
+  .skill-node-name-full {
+    display: none;
+  }
+
+  .skill-node-name-short {
+    display: inline;
+  }
+}
+
+@media (max-height: 820px) and (min-width: 701px) {
+  .portrait-holder {
+    --portrait-w: min(34vw, 45vh, 400px);
+    --portrait-w: min(34vw, 45svh, 400px);
+    --portrait-y: clamp(12px, 2.1vh, 20px);
+  }
+}
+
+@media (max-width: 700px) {
+  .orbit-stage {
+    --orbit-radius-ratio: 0.68;
+    --orbit-depth: 0.4;
+  }
+
+  .portrait-holder {
+    --portrait-w: min(64vw, 36vh, 290px);
+    --portrait-w: min(64vw, 36svh, 290px);
+    --portrait-y: clamp(14px, 2.2vh, 22px);
+  }
+
+  .skill-node {
+    gap: 6px;
+    padding: 6px 7px 5px;
+    font-size: 8px;
+    letter-spacing: 0.05em;
+  }
+
+  .skill-node-name {
+    font-size: 8px;
+  }
+
+  .skill-dossier {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    width: auto;
+    max-height: 72svh;
+    padding: 17px 18px 18px;
+  }
+
+  .dossier-body > p {
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+
+  .dossier-index li {
+    grid-template-columns: 22px minmax(0, 1fr);
+  }
+
+  .dossier-index-category {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) and (max-height: 700px) {
+  .portrait-holder {
+    --portrait-w: min(58vw, 32vh, 240px);
+    --portrait-w: min(58vw, 32svh, 240px);
+    --portrait-y: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .skill-node {
+    padding: 5px 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait-holder,
+  .skill-dossier,
+  .orbit-scrim,
+  .skill-node {
+    transition-duration: 0.01ms;
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Film Sentiment illustration</title>
+  <desc id="desc">An editorial illustration for Film Sentiment, nlp and sentiment.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#284232" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#284232" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#284232" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">11</text>
+
+  <g fill="none" stroke="#284232">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#284232" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#284232" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#284232" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#284232" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <rect x="-144" y="-102" width="288" height="186" rx="5"/>
+      <path d="M-144 -62H144M-144 44H144"/>
+      <g fill="#284232" stroke="none" opacity="0.55">
+        <circle cx="-126" cy="-82" r="5"/><circle cx="-102" cy="-82" r="5"/><circle cx="-78" cy="-82" r="5"/><circle cx="-54" cy="-82" r="5"/><circle cx="-30" cy="-82" r="5"/><circle cx="-6" cy="-82" r="5"/><circle cx="18" cy="-82" r="5"/><circle cx="42" cy="-82" r="5"/><circle cx="66" cy="-82" r="5"/><circle cx="90" cy="-82" r="5"/><circle cx="114" cy="-82" r="5"/>
+        <circle cx="-126" cy="64" r="5"/><circle cx="-102" cy="64" r="5"/><circle cx="-78" cy="64" r="5"/><circle cx="-54" cy="64" r="5"/><circle cx="-30" cy="64" r="5"/><circle cx="-6" cy="64" r="5"/><circle cx="18" cy="64" r="5"/><circle cx="42" cy="64" r="5"/><circle cx="66" cy="64" r="5"/><circle cx="90" cy="64" r="5"/><circle cx="114" cy="64" r="5"/>
+      </g>
+      <path d="M-104 4L-74 -42L-44 26L-14 -16L16 34L46 -32L76 14L106 -4"/>
+      <circle cx="46" cy="-32" r="6" fill="#284232" stroke="none"/>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>

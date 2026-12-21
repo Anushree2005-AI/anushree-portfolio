@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">EcoImpact Scanner illustration</title>
+  <desc id="desc">An editorial illustration for EcoImpact Scanner, environmental analytics.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#3f6f5e" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#3f6f5e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#3f6f5e" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">04</text>
+
+  <g fill="none" stroke="#3f6f5e">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#3f6f5e" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#3f6f5e" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#3f6f5e" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#3f6f5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <circle cx="0" cy="0" r="126"/>
+      <path d="M-126 0H126M0 -126C-54 -82 -54 82 0 126C54 82 54 -82 0 -126Z"/>
+      <path d="M-108 -64C-64 -40 64 -40 108 -64M-108 64C-64 40 64 40 108 64" opacity="0.55"/>
+      <path d="M0 -154C30 -120 48 -92 48 -66C48 -38 26 -16 0 -16C-26 -16 -48 -38 -48 -66C-48 -92 -30 -120 0 -154Z" fill="#f2efe6"/>
+      <circle cx="0" cy="-66" r="11" fill="#3f6f5e" stroke="none"/>
+      <g opacity="0.65">
+        <path d="M-104 142V112M-80 142V90M-56 142V120"/>
+      </g>
+      <circle cx="122" cy="-126" r="5" fill="#3f6f5e" stroke="none"/>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>

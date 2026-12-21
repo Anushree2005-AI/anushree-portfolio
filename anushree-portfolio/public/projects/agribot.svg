@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">AgroBot illustration</title>
+  <desc id="desc">An editorial illustration for AgroBot, conversational ai.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#3f7d5a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#3f7d5a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#3f7d5a" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">02</text>
+
+  <g fill="none" stroke="#3f7d5a">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#3f7d5a" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#3f7d5a" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#3f7d5a" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#3f7d5a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <path d="M-10 128C-10 48 22 5 0 -88C-42 -20 -74 54 -70 128"/>
+      <path d="M-10 96V-18"/>
+      <path d="M-10 38C-56 34 -84 4 -90 -40C-44 -38 -16 -10 -10 38Z"/>
+      <path d="M-10 66C38 62 66 28 74 -16C28 -12 0 18 -10 66Z"/>
+      <rect x="-116" y="-130" width="126" height="72" rx="22"/>
+      <path d="M-99 -112H-8M-99 -91H-30"/>
+      <path d="M-18 -58L-46 -35L-18 -18"/>
+      <circle cx="86" cy="-98" r="7" fill="#3f7d5a" stroke="none"/>
+      <circle cx="108" cy="-66" r="4" fill="#3f7d5a" stroke="none"/>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>

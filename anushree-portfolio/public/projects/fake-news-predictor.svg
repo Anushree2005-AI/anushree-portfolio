@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Fake News Predictor illustration</title>
+  <desc id="desc">An editorial illustration for Fake News Predictor, nlp classification.</desc>
+
+  <defs>
+    <radialGradient id="tint" cx="72%" cy="46%" r="56%">
+      <stop offset="0%" stop-color="#c0392b" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#c0392b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="#f2efe6"/>
+  <rect width="1200" height="600" fill="url(#tint)"/>
+
+  <text x="256" y="438" text-anchor="middle" fill="#c0392b" fill-opacity="0.09" font-family="Georgia, 'Times New Roman', serif" font-size="440" font-style="italic" letter-spacing="-18">08</text>
+
+  <g fill="none" stroke="#c0392b">
+    <circle cx="870" cy="300" r="258" stroke-opacity="0.22"/>
+    <circle cx="870" cy="300" r="218" stroke-opacity="0.16" stroke-dasharray="3 12"/>
+    <circle cx="870" cy="300" r="174" stroke-opacity="0.09"/>
+    <path d="M560 300H1164M870 22V578" stroke-opacity="0.08"/>
+    <circle cx="870" cy="46" r="6" fill="#c0392b" stroke="none" opacity="0.6"/>
+    <circle cx="1112" cy="398" r="5" fill="#c0392b" stroke="none" opacity="0.5"/>
+    <circle cx="650" cy="486" r="4" fill="#c0392b" stroke="none" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(870 300)" fill="none" stroke="#c0392b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    
+      <rect x="-132" y="-112" width="264" height="224" rx="4"/>
+      <path d="M-132 -58H132M-132 58H132"/>
+      <path d="M-96 -24H-14M-96 10H22M-96 44H-26"/>
+      <path d="M8 -84H104M8 -24H72M8 10H104M8 44H48"/>
+      <path d="M-116 112L116 -112" stroke-width="8" opacity="0.85"/>
+      <circle cx="94" cy="88" r="26"/>
+      <path d="M82 88H106M94 76V100"/>
+    
+  </g>
+
+  <g fill="none" stroke="#20251e" stroke-opacity="0.18">
+    <path d="M64 64h44M64 64v44M1136 64h-44M1136 64v44M64 536h44M64 536v-44M1136 536h-44M1136 536v-44"/>
+  </g>
+</svg>
